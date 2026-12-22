@@ -1,43 +1,47 @@
-# Logsfolio – Free tailwind CSS & React Portfolio Website Template
-#### Preview
+# 👨‍💻 N Manjunath — Developer Portfolio
 
- - [Demo](https://themewagon.github.io/logsfolio/)
+A clean, modern, and responsive personal portfolio website built with **React** and **Tailwind CSS** [0.1.3]. Showcasing my backend & full-stack software development experience, featured projects, and technical skills [0.1.2].
 
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/logsfolio/)
+🔗 **Live Demo:** [View Portfolio](https://your-portfolio-link.com)
 
-## Getting Started
+---
 
-1. Clone Repository
-```
-# unzip logsfolio-react.zip, then:
-cd logsfolio-react
-```
-2. Install Dependencies
-```
-npm i
-```
-3. Run the development server:
+## 🚀 About Me
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+I am a **Software Developer** and Computer Science graduate from **Rajiv Gandhi University Of Knowledge Technologies, Srikakulam** (CGPA: 8.84) [0.1.2]. With hands-on internship experience in backend development, databases, and REST APIs, I specialize in building scalable, data-driven applications and optimizing database performance [0.1.2].
 
-Edit your portfolio details in `src/data/data.json`.
+---
 
-## Author 
-```
-Design and code is completely written by Logging Studio and development team. 
-```
+## 🛠️ Tech Stack
 
-## License
+* **Frontend:** React.js, Tailwind CSS, Redux [0.1.2]
+* **Backend:** Node.js, Express.js, REST APIs, JWT Authentication [0.1.2]
+* **Databases:** SQL, MySQL, MongoDB, Mongoose, Query Optimization & Indexing [0.1.2]
+* **Languages:** Java, JavaScript [0.1.2]
+* **Tools:** Git, GitHub, Postman, VS Code [0.1.2]
 
- - Design and Code is Copyright &copy; <a href="https://github.com/Logging-Studio" target="_blank">Logging Studio</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+---
+
+## 📌 Featured Projects
+
+### 1. [Doctor Appointment Booking System](https://github.com)
+* **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS, Razorpay [0.1.2]
+* Built a scalable backend with 15+ REST APIs for appointments, scheduling, payments, and user management [0.1.2].
+* Implemented JWT authentication and Role-Based Access Control (RBAC) for patients, doctors, and admins [0.1.2].
+* Integrated the Razorpay payment gateway with secure payment verification [0.1.2].
+
+### 2. [DevTinder – Social Connection Platform](https://github.com)
+* **Tech Stack:** React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT [0.1.2]
+* Developed a full-stack developer networking platform with secure JWT-based authentication [0.1.2].
+* Built user profile management with live previews, protected routes, connection request workflows, and a personalized user feed [0.1.2].
+
+---
+
+## ⚙️ Getting Started (Run Locally)
+
+To run this project on your local machine:
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com
+   cd your-portfolio-repo
