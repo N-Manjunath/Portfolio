@@ -1,0 +1,172 @@
+{
+  "visual": {
+    "navbar": {
+      "links": [
+        {
+          "label": "Home",
+          "path": "#home"
+        },
+        {
+          "label": "About",
+          "path": "#about"
+        },
+        {
+          "label": "Skills",
+          "path": "#skills"
+        },
+         {
+          "label": "Experience",
+          "path": "#experience"
+        },
+         {
+          "label": "Projects",
+          "path": "#projects"
+        },
+       
+       
+        {
+          "label": "Contact",
+          "path": "#contact"
+        }
+      ]
+    },
+    "home": {
+      "sections": {
+        "banner": true,
+        "experience": true,
+        "project": true,
+        "education": true
+      }
+    }
+  },
+  "personalInfo": {
+    "name": "N Manjunath",
+    "title": "Full Stack Developer",
+    "location": "Bangalore ",
+    "bio": "I am a passionate full-stack developer with a strong background in building modern, scalable web applications. Lets collaborate and bring your ideas to life."
+  },
+  "contactInfo": {
+    "email": "nmanju1612@gmail.com",
+    "phone": "918-253-7069",
+    "linkedin":"https://www.linkedin.com/in/manjunath1612",
+    "github": "https://github.com/N-Manjunath",
+    "twitter": "https://x.com/Manjunath727",
+    "website": "#!"
+  },
+  "skills": {
+    "languages": [
+      "JavaScript",
+      "Java",
+      "C"
+    ],
+    "frontend": [
+      "HTML",
+      "CSS",
+      "React",
+      "Redux",
+      "Tailwind"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "SQL",
+      "MongoDB",
+      "REST APIs"
+    ],
+    "tools": [
+      "Git",
+      "Github",
+      "Postman"
+    ]
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "Doctor Appointment Booking System",
+      "description": "A full-featured Medical Appointment Booking System built using the MERN stack, designed for seamless interaction between Admin, Doctors, and Patients. The system allows patients to book appointments easily, doctors to manage their schedules efficiently, and admins to oversee the entire platform.",
+      "technologies": [
+        "Javascript",
+        "React.js",
+        "TailwindCSS",
+        "MongoDB",
+        "Node.js",
+        "Express,js",
+        "Razorpay",
+        "JWT"
+
+      ],
+      "live_url": "https://medical-appointment-23sk.vercel.app/",
+      "code_repo_url": "https://github.com/N-Manjunath/Medical-Appointment",
+      "cover": "/assets/project_1.jpeg"
+    },
+    {
+      "id": "2",
+      "title": "DevTinder",
+      "description": "DevTinder – Social platform to connect, share, and manage user connections built with MERN stack and JWT authentication.",
+      "technologies": [
+        "Javascript",
+        "React.js",
+        "TailwindCSS",
+        "MongoDB",
+        "Node.js",
+        "Express,js",
+        "JWT"
+      ],
+      "code_repo_url": "https://github.com/N-Manjunath/DevTinder",
+      "cover": "/assets/project_2.jpeg"
+    },
+    {
+      "id": "3",
+      "title": "Simon Game",
+      "description": "The Simon game in JavaScript is a memory game with four colored buttons. The computer shows a sequence of colors, and the player must repeat it. Each round adds a new color. Built with HTML/CSS for buttons and JS to generate sequences, handle clicks, and check correctness.",
+      "technologies": [
+        "Javascript",
+        "CSS",
+        "HTML",
+        "DOM Manipulations"
+      ],
+      "code_repo_url": "https://github.com/N-Manjunath/Simon-Game",
+      "cover": "/assets/project_3.jpeg"
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "1",
+      "company": "Technoji Global Pvt. Ltd.",
+      "location": "Visakhapatnam",
+      "role": "Software Developer Intern",
+      "startDate": "Dec 2025",
+      "endDate": "May 2026",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "React"
+      ],
+      "keyResponsibilities": [
+        "Built and maintained 12+ production REST APIs for authentication, authorization, and user management.",
+        "Reduced API response time by 30% by optimizing database queries with indexing and aggregation pipelines.",
+        "Debugged backend issues and improved API reliability across authentication and dashboard services.",
+        "Collaborated with frontend developers to integrate APIs into React applications and support data-driven dashboards."
+      ]
+    }
+  ],
+  "education": [
+     {
+      "id": "2",
+      "institution": "RGUKT,Srikakulam",
+      "degree": "Bachelor of Technology in Computer Science",
+      "description": "Completed a comprehensive curriculum in computer science, including courses in data structures, algorithms, software engineering, and artificial intelligence. Worked on several projects, including a web application for managing student organizations and a mobile app for tracking fitness activities.",
+      "startDate": "2022 ",
+      "endDate": "2026"
+    },
+    {
+      "id": "2",
+      "institution": "RGUKT,Srikakulam",
+      "degree": "Intermediate Education",
+      "description": "Completed a Coursera specialization that focused on building full-stack web applications using React, Node.js, Express, and MongoDB. Learned best practices for designing and implementing responsive, scalable, and secure web applications.",
+      "startDate": "2020",
+      "endDate": "2022"
+    }
+  ]
+}
